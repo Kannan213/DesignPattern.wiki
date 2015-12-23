@@ -6,3 +6,7 @@ Design Patterns Principles:
    -- Take what varies and encapsulate it so it won't affect the rest of the code.
 2. Program to an interface, not to an implementation.
    -- Program to interface mean "Program to super type" - good practice of coding.
+3. Favor composition over inheritance.
+
+
+
